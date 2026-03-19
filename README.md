@@ -1,10 +1,31 @@
 # Useful-links
-Useful links
 
-`chat gpt is bullshit` https://link.springer.com/article/10.1007/s10676-024-09775-5
-
-## Cover Song Detection, Music and AI/Deep Learning
-- https://arxiv.org/abs/2502.16936v3
-- https://www.v7labs.com/blog/contrastive-learning-guide
-- https://huggingface.co/blog/matryoshka
-- https://music-ir.org/mirex/wiki/2024:Cover_Song_Identification
+## math
+- https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf
+- https://people.math.harvard.edu/~shani/Teaching/141/141A-Notes.pdf
+- https://www.gametheory.net/
+- http://www.math.wm.edu/~leemis/chart/UDR/UDR.html
+- http://zhat.io/articles/primer-probability-theory
+- https://www.mathstat.dal.ca/~selinger/papers/lambdanotes.pdf
+- https://users.cs.northwestern.edu/~riesbeck/proofs.html
+- https://www.math.cmu.edu/~ploh/olympiad.shtml
+- https://www.reddit.com/r/math/comments/7gqhlc/what_to_say_instead_of_trivially/
+## cs-general
+- https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/
+- https://mukulrathi.com/create-your-own-programming-language/intro-to-type-checking/
+- https://crypto.stanford.edu/~blynn/lambda/
+## security-crypto
+- https://zeux.io/2022/01/08/on-proebstings-law/
+- https://vikramoberoi.com/a-primer-on-roaring-bitmaps-what-they-are-and-how-they-work/
+- https://www.davidsalomon.name/assem.advertis/asl.pdf
+- https://graphics.stanford.edu/~seander/bithacks.html
+## linux & vim
+- https://archlinux.org/
+- https://vim.rtorr.com/
+- https://vimhelp.org/version9.txt.html#new-9
+- https://rudism.com/vim.html
+## rust
+- https://cheats.rs/
+- https://rust-unofficial.github.io/patterns/
+- https://recursion.wtf/posts/rust_schemes/
+- https://recursion.wtf/posts/rust_schemes_2/
